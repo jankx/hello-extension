@@ -1,0 +1,13 @@
+{
+    "name": "Hello Extension",
+    "description": "A simple hello world extension for Jankx theme to demonstrate extension loading.",
+    "version": "1.0.0",
+    "author": "Jankx Team",
+    "extension_id": "jankx-hello",
+    "caller": {
+        "file": "HelloExtension.php",
+        "class": "Jankx\\Extensions\\HelloExtension",
+        "method": "register_hooks"
+    },
+    "auto_activate": true
+}
